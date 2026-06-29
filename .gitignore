@@ -1,0 +1,4 @@
+.artifacts/
+*/data/
+tmp/
+*.tmp
